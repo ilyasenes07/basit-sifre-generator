@@ -1,5 +1,5 @@
 # basit-sifre-generator
-# Basit Şifre Üretici (Basit Sifre Generator)
+# Basit Şifre Üretici 
 
 ## Özellikler
 - **Özel Uzunluk:** Kullanıcılar ihtiyaç duydukları şifrenin tam uzunluğunu belirleyebilirler.
